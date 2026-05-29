@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# Playwright browser cache
+playwright/
+
+# Output files
+
+crawler/
+
+# OS files
+.DS_Store
+Thumbs.db
